@@ -20,6 +20,21 @@ The [**EPA**](https://www.epa.gov/greenvehicles/learn-about-green-vehicles) (Uni
 The [main types of pollutants](https://auto.howstuffworks.com/air-pollution-from-cars.htm) emitted from cars include **carbon monoxide, hydrocarbons, nitrogen oxide and particulate matters**. These pollutants contribute towards several serious health related problems like Asthma attacks, Chronic Obstructive Pulmonary Disease, Reduced lung function, Pulmonary cancer and many  more. Its effects on the environment cannot be ignored either. Nitrogen dioxide released from automobiles can result in acid rain when they mix with oxygen and water in the atmosphere. [Acid rain](https://www.nationalgeographic.org/encyclopedia/air-pollution/#:~:targetText=Long%2Dterm%20health%20effects%20from,air%20pollutants%20cause%20birth%20defects.) erodes soil, degrades water quality and  can even cause the decay of buildings. It can also lead to **ozone depletion, wildfires, and global climate change**.
 
 #### 1.3 Why does it matter?
-Reducing pollutants in the air is important for human health and the environment. As discussed earlier, motor vehicles release these harmful pollutants which lead to circulatory and respiratory issues as well as disastrous environmental effects. It is time that we take these issues seriously. The resources we have on this earth aren't **infinite**. We might not have enough for future generations to thrive or even us if we're not sparing. thus, reducing the number of vehicles which are not efficient and emit pollutants in large quantities can be a huge step towards fighting issues such as climate change and providing a healthy life for ourselves as well as the future generations.
+Reducing pollutants in the air is important for human health and the environment. As discussed earlier, motor vehicles release these harmful pollutants which lead to circulatory and respiratory issues as well as disastrous environmental effects. It is time that we take these issues seriously. The resources we have on this earth aren't **infinite**. We might not have enough for future generations to thrive or even us if we're not sparing. Thus, reducing the number of vehicles which are not efficient and emit pollutants in large quantities can be a huge step towards fighting issues such as climate change and providing a healthy life for ourselves as well as the future generations.
 
+#### 1.4 How will it be Addressed?
+Our group aims to expose which vehicle manufacturing companies are good for the environment and which ones are harmful, based on the fuel economy and the quantity of pollutants emitted by the cars manufactured by these companies. We are using large and reliable datasets for our project which will enable us to analyze and provide this information. In general, we are using a bar graph to depict the fuel efficiency of the cars based on manufacturers. For data wrangling, we filtered out data not relevant to us. 
+This will help in spreading awareness and influencing people's decision while buying new cars. This in turn can also bring down the sales of car companies which do not make environmental friendly cars, forcing them to refine their manufacturing methods. 
+
+## 2.0 Research Questions
+#### Research Question 1:
+Which car manufacturer makes the greenest, most environmentally friendly cars on the market? Using this, we also want to explore which manufacturers make the most polluting cars?
+    
+#### Research Question 2:
+Does the environmental friendliness of different cars vary much, or do they all basically pollute the same base amount? How much is this variance and what factors does it stem from the most?
+
+### Research question 3:
+Is there a certain fuel type that is consistently more eco friendly? If so, what is the volume of such cars on the market?
+
+## 3.0  The Data Sets
 
