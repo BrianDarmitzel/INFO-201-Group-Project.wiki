@@ -40,7 +40,7 @@ Is there a certain fuel type that is consistently more eco friendly? If so, what
 ### Dataset 1
 The dataset is available here [Light Duty Vehicles and Trucks Test Results](https://www.epa.gov/sites/production/files/2019-02/light-duty-vehicle-test-results-report-2014-present.xlsx)
 * #### Who created it?
-This dataset was create by the EPA (United States Environmental Protection Agency). 
+This dataset was created by the EPA (United States Environmental Protection Agency). 
 * #### Why was it created?
 It was created to demonstrate compliance with federal fuel economy regulations. 
 * #### Where cam you access it?
