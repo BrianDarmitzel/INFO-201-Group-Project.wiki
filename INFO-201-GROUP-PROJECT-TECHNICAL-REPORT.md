@@ -43,10 +43,10 @@ The dataset is available here [Light Duty Vehicles and Trucks Test Results](http
   This dataset was created by the EPA (United States Environmental Protection Agency). 
 * #### Why was it created?
   It was created to demonstrate compliance with federal fuel economy regulations. 
-* #### Where cam you access it?
+* #### Where can you access it?
   You can access the dataset [here](https://www.epa.gov/compliance-and-fuel-economy-data/annual-certification- 
   data-vehicles-engines-and-equipment) on EPA's website. 
-* #### What represents an “observation”
+* #### What represents an “observation”?
   An **"observation"** consists of the manufacturer's name and model including specific information about the car 
   like it's weight, transmission type, type of fuel it runs on etc. 
 * #### What “variables” does each observation have?
@@ -59,7 +59,7 @@ The dataset is available here [Light Duty Vehicles and Trucks Test Results](http
   dataset contains all or nearly all major car manufactures in the US. 
 * #### Strengths and weaknesses
   As shown in the dataset, the vehicles consuming diesel and natural gas commonly have lower CO2 standard, 
-  compared to those using gasoline and electricity. Therefore, by analyzing this dataset will help us to find out 
-  which type of vehicle is most environmentally friendly (**Environmental Sustainability**). One drawback of the 
+  compared to those using gasoline and electricity. Therefore, analyzing this dataset will help us find out 
+  which type of vehicle is most environment friendly (**Environmental Sustainability**). One drawback of the 
   dataset is that you cannot consider other countries (**Crossing National Boundaries**) as this dataset only 
   deals with cars in the US.
