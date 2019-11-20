@@ -42,14 +42,24 @@ The dataset is available here [Light Duty Vehicles and Trucks Test Results](http
 * #### Who created it?
   This dataset was created by the EPA (United States Environmental Protection Agency). 
 * #### Why was it created?
-It was created to demonstrate compliance with federal fuel economy regulations. 
+  It was created to demonstrate compliance with federal fuel economy regulations. 
 * #### Where cam you access it?
-You can access the dataset [here](https://www.epa.gov/compliance-and-fuel-economy-data/annual-certification-data-vehicles-engines-and-equipment) on EPA's website. 
+  You can access the dataset [here](https://www.epa.gov/compliance-and-fuel-economy-data/annual-certification- 
+  data-vehicles-engines-and-equipment) on EPA's website. 
 * #### What represents an “observation”
-An **"observation"** consists of the manufacturer's name and model including specific information about the car like it's weight, transmission type, type of fuel it runs on etc. 
+  An **"observation"** consists of the manufacturer's name and model including specific information about the car 
+  like it's weight, transmission type, type of fuel it runs on etc. 
 * #### What “variables” does each observation have?
-There are 45 columns in our dataset with many we don't require for the purpose of our project. Most importantly, it shows the CO2 standard(g/ton-mile), which informs us of how much CO2 would be emitted per mile, and thus how serious it would affect our environment. Information about each variable can be found in **Appendix 1: Data Dictionary**. 
+  There are 45 columns in our dataset with many we don't require for the purpose of our project. Most importantly, 
+  it shows the CO2 standard(g/ton-mile), which informs us of how much CO2 would be emitted per mile, and thus how 
+  serious it would affect our environment. Information about each variable can be found in **Appendix 1: Data 
+  Dictionary**. 
 * #### How big is the dataset?
-The dataset is very large containing about 186,985 entries. Thus, we can come up with good insights as the dataset contains all or nearly all major car manufactures in the US. 
+  The dataset is very large containing about 186,985 entries. Thus, we can come up with good insights as the 
+  dataset contains all or nearly all major car manufactures in the US. 
 * #### Strengths and weaknesses
-As shown in the dataset, the vehicles consuming diesel and natural gas commonly have lower CO2 standard, compared to those using gasoline and electricity. Therefore, by analyzing this dataset will help us to find out which type of vehicle is most environmentally friendly (**Environmental Sustainability**). One drawback of the dataset is that you cannot consider other countries (**Crossing National Boundaries**) as this dataset only deals with cars in the US.
+  As shown in the dataset, the vehicles consuming diesel and natural gas commonly have lower CO2 standard, 
+  compared to those using gasoline and electricity. Therefore, by analyzing this dataset will help us to find out 
+  which type of vehicle is most environmentally friendly (**Environmental Sustainability**). One drawback of the 
+  dataset is that you cannot consider other countries (**Crossing National Boundaries**) as this dataset only 
+  deals with cars in the US.
