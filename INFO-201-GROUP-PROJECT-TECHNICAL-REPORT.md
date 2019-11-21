@@ -80,8 +80,7 @@ The dataset is available here [Light Duty Vehicles and Trucks Test Results](http
   determine which type of vehicle result in less pollutions, the vehicle category with more variables would lead 
   to more accurate analysis. In addition, the dataset includes green house gas scores(ghgScore), not only CO2 
   standard, which helps us comprehensively figure out its impact on environment. Information about each variable 
-  can be found in **Appendix 1: Data Dictionary**.
-  Dictionary**. 
+  can be found in **Appendix 1: Data Dictionary**. 
 * #### How big is the dataset?
   The dataset is large (smaller compared to **dataset 1**) containing about 41,956 entries. Thus, we can come up 
   with good insights as the dataset contains all or nearly all major car manufactures in the US with more specific 
