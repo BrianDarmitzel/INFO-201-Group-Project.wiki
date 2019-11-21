@@ -33,9 +33,6 @@ Which car manufacturer makes the greenest, most environmentally friendly cars on
 #### Research Question 2:
 Does the environmental friendliness of different cars vary much, or do they all basically pollute the same base amount? How much is this variance and what factors does it stem from the most?
 
-### Research question 3:
-Is there a certain fuel type that is consistently more eco friendly? If so, what is the volume of such cars on the market?
-
 ## 3.0  The Data Sets
 ### Dataset 1
 The dataset is available here. [Light Duty Vehicles and Trucks Test Results](https://www.epa.gov/sites/production/files/2019-02/light-duty-vehicle-test-results-report-2014-present.xlsx).
@@ -94,6 +91,7 @@ The dataset is available here. [Light Duty Vehicles and Trucks Test Results](htt
 
 ### How we organized and cleaned our data
 For organizing our data using these big datasets, we filtered out columns that we felt we don't need. 
-* In **dataset 1**, we filtered out columns like **Number of Gears, Transmission Type and Certificate Region**. We only used five columns, **Model Year, Represented Test Vehicle Make, Represented Test Vehicle Model, Emission Name and Rounded Emission Result**. These were the most useful columns to us and we filtered it by grouping by car manufacturers and using their Carbon Monoxide emissions. We didn't have much problem dealing with missing values as the dataset was good any had barely any missing values. For the rare case of a missing value, we just used **na.rm = true** in our summarize function. Refer to **Appendix 1: Data Dictionary** for more information on these variables. 
+* In **dataset 1**, we filtered out columns like **Number of Gears, Transmission Type and Certificate Region**. We only used five columns, **Model Year, Represented Test Vehicle Make, Represented Test Vehicle Model, Emission Name and Rounded Emission Result**. These were the most useful columns to us and we filtered it by grouping by car manufacturers and using their Carbon Monoxide emissions. We didn't have much problem dealing with missing values as the dataset was good and had barely any missing values. For the rare case of a missing value, we just used **na.rm = true** in our summarize function. Refer to **Appendix 1: Data Dictionary** for more information on these variables. 
 
-* In **dataset 2**, 
+* In **dataset 2**, we directly removed the columns we don't require from the dataset using **select and the '-' operator**. Some of these columns include, **city08U, cityA08U, startStop, hpv etc**. 
+For this particular dataset, the naming of the columns were unclear. So while selecting the columns useful to us, we renamed all them using the metadata for our users to understand it better. We didn't have any problem dealing with missing values as the dataset was good and had none. Information on all the variables we used from this dataset can be found in **Appendix 1: Data Dictionary**.  
