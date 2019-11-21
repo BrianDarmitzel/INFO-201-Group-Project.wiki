@@ -171,7 +171,23 @@ Retrieved from https://ecotopical.com/cleantechnica/257184/visualization-2012201
 | charge240              | Time to charge electric vehicle at 240 V | Number | Hours |
 | combinedCD             | Combined gas usage  in charge depleting mode | Number | (gal/100 mi) |
 | combinedUF             | EPa combined utility factor for PHEV | Number | |
-| ghgScore               | EPA GHG score | Number | |
+| ghgScore               | EPA GHG(greenhouse has) score | Number | |
+| city08                 | City MPG for main fuel(miles per gallon) | Number | miles/ gallon |
+| cityA08 | City MPG for alternate fuel(miles per gallon) | Number | miles/ gallon |
+| cityCD | City gas consumption (gallons/100 miles) in charge depleting mode | Number | gallons/100 miles |
+| cityE | City electricity consumption in kw-hrs/100 miles | Number | kw-hrs/100 miles |
+| cityUF | EPA city utility factor for PHEV (hybrid cars) | Number | |
+| co2 | Tailpipe CO2 in grams/mile for main fuel | Number | grams/ mile |
+| co2A | Tailpipe CO2 in grams/mile for alternate fuel | Number | grams/mile |
+| comb08 | Combined MPG for main fuel | Number | miles/gallon |
+| combA08 | Combined MPG for alternate fuel | Number | miles/gallon |
+| combE | Combined electricity consumption in kw-hrs/100 miles | Number | kw-hrs/100 miles |
+| engId | EPA model type index | Number | |
+| eng_dscr | Engine Description | String | |
+| evMotor | Electric Motor | String | |
+| feScore | EPA fuel economy score | Number | |
+| fuelCost08 | Annual fuel cost for main fuel | Number | Dollars
+| fuelCostA08 | Annual fuel cost for alternate fuel | Number | Dollars     
 
 ## Appendix 2: Reflections
 
