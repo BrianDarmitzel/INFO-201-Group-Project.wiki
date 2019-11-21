@@ -38,7 +38,7 @@ Is there a certain fuel type that is consistently more eco friendly? If so, what
 
 ## 3.0  The Data Sets
 ### Dataset 1
-The dataset is available here [Light Duty Vehicles and Trucks Test Results](https://www.epa.gov/sites/production/files/2019-02/light-duty-vehicle-test-results-report-2014-present.xlsx).
+The dataset is available here. [Light Duty Vehicles and Trucks Test Results](https://www.epa.gov/sites/production/files/2019-02/light-duty-vehicle-test-results-report-2014-present.xlsx).
 * #### Who created it?
   This dataset was created by the EPA (United States Environmental Protection Agency). 
 * #### Why was it created?
@@ -90,4 +90,8 @@ The dataset is available here [Light Duty Vehicles and Trucks Test Results](http
   department of energy), spreads awareness(by providing specific details of the cars) and facilitates 
   environmental sustainability(by providing green house gas scores) (**Choose desired values**). One weakness of 
   the dataset is that if you consider it 10 years down the line, with more eco-friendly and fuel efficient cars on 
-  the market, the dataset may no longer hold any value(**Obsolescence**).  
+  the market, the dataset may no longer hold any value(**Obsolescence**). 
+
+### How we organized and cleaned our data
+For organizing our data using these big datasets, we filtered out columns that we felt we don't need. 
+* In **dataset 1**, we filtered out columns like **Number of Gears, Transmission Type and Certificate Region**. We mainly used columns like **Model Year, Represented Test Vehicle Make, Represented Test Vehicle Model, Emission Name andRounded Emission Result**. These were the most useful columns to us and we filtered it using how much Carbon Monoxide they emit. Refer to **Appendix 1: Data Dictionary** for more information on these variables. 
