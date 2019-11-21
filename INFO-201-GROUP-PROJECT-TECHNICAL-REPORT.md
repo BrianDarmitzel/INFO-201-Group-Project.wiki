@@ -86,4 +86,8 @@ The dataset is available here [Light Duty Vehicles and Trucks Test Results](http
   with good insights as the dataset contains all or nearly all major car manufactures in the US with more specific 
   vehicle information. 
 * #### Strengths and weaknesses
- 
+  The advantages of this dataset are numerous. The dataset is trustworthy (as it was created by the US 
+  department of energy), spreads awareness(by providing specific details of the cars) and facilitates 
+  environmental sustainability(by providing green house gas scores) (**Choose desired values**). One weakness of 
+  the dataset is that if you consider it 10 years down the line, with more eco-friendly and fuel efficient cars on 
+  the market, the dataset may no longer hold any value(**Obsolescence**).  
