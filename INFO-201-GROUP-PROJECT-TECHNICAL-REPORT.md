@@ -105,6 +105,6 @@ As you can see above, we implemented a bar graph that directly answers **Researc
 ### Visualization two
 ![Visualization 2](https://github.com/BrianDarmitzel/INFO-201-Group-Project/blob/master/pictures/vis2.png)
 
-As you can see above, we implemented a bar graph that directly answers **Research Question 2** by showing us the **top 10** most fuel efficient car manufacturers based on it's miles per gallon ratio. More miles per gallon implies better fuel efficiency as. More fuel efficiency is better for the environment as lesser gas is used resulting in lesser emission into the atmosphere and cheaper cost of fuel. We show this by setting **Miles per gallon on city** on the x-axis against various **car manufacturers** on the y-axis. Furthermore, we ordered our results is descending order so it is easier for anyone to understand the exact ranking in terms of fuel efficiency. 
+As you can see above, we implemented a bar graph that directly answers **Research Question 2** by showing us the **top 10** most fuel efficient car manufacturers based on it's miles per gallon ratio. More miles per gallon implies better fuel efficiency. More fuel efficiency is better for the environment as lesser gas is used resulting in lesser emission into the atmosphere and cheaper cost of fuel. We show this by setting **Miles per gallon on city** on the x-axis against various **car manufacturers** on the y-axis. Furthermore, we ordered our results is descending order so it is easier for anyone to understand the exact ranking in terms of fuel efficiency. 
 
 
