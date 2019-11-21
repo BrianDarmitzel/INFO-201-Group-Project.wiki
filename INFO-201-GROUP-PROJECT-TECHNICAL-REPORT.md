@@ -28,7 +28,7 @@ This will help in spreading awareness and influencing people's decision while bu
 
 ## 2.0 Research Questions
 #### Research Question 1:
-Which car manufacturer makes the greenest, most environmentally friendly cars on the market? Using this, we also want to explore which manufacturers make the most polluting cars?
+Which car manufacturer makes the least green, most polluting cars on the market?
     
 #### Research Question 2:
 Does the environmental friendliness of different cars vary much, or do they all basically pollute the same base amount? How much is this variance and what factors does it stem from the most?
@@ -98,4 +98,5 @@ For this particular dataset, the naming of the columns were unclear. So while se
 
 ## 4.0 Information Visualizations
 ### Visualization one 
-![Visualization 1](https://github.com/BrianDarmitzel/INFO-201-Group-Project/blob/master/pictures/visualization1.png)
+![Visualization 1](https://github.com/BrianDarmitzel/INFO-201-Group-Project/blob/master/pictures/vis1.png)
+As you can see above, we implemented a bar graph that directly answers **Research Question 1** by showing us the cars manufacturers that contribute to most pollution. We show this by setting **Average Carbon Monoxide Emitted (g/mi)** on the x-axis against various **car manufacturers** on the y-axis. Furthermore, we ordered our results is descending order so it is easier for anyone to make faster insights on the graph. 
