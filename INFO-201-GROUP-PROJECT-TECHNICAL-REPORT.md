@@ -99,4 +99,5 @@ For this particular dataset, the naming of the columns were unclear. So while se
 ## 4.0 Information Visualizations
 ### Visualization one 
 ![Visualization 1](https://github.com/BrianDarmitzel/INFO-201-Group-Project/blob/master/pictures/vis1.png)
-As you can see above, we implemented a bar graph that directly answers **Research Question 1** by showing us the cars manufacturers that contribute to most pollution. We show this by setting **Average Carbon Monoxide Emitted (g/mi)** on the x-axis against various **car manufacturers** on the y-axis. Furthermore, we ordered our results is descending order so it is easier for anyone to make faster insights on the graph. 
+
+As you can see above, we implemented a bar graph that directly answers **Research Question 1** by showing us the **top 10** car manufacturers that contribute to most pollution. We show this by setting **Average Carbon Monoxide Emitted (g/mi)** on the x-axis against various **car manufacturers** on the y-axis. Furthermore, we ordered our results is descending order so it is easier for anyone to understand the exact ranking in terms of pollution. 
