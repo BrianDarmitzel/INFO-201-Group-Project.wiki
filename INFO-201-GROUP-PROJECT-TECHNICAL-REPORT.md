@@ -109,6 +109,33 @@ As you can see above, we implemented a bar graph that directly answers **Researc
 
 ## 5.0 Technical description of Shiny application
 ### 5.1 How did we load our data?
-  * we loaded
+The data was given to us in **CSV** format. We loaded the data by sourcing the .R files that read the CSV files into a dataframe.
+
+### 5.2 What major libraries did we use?
+The libraries used in the shiny application were **shiny, htmltools and ggplot2**.
+
+### 5.3 How did we organize our code (directories and code files)?
+We used a single R file to implement the shiny application.
+
+## 6.0 Conclusion
+
+## References
+[1] Union of Concerned Scientists. (2014, July 18). Vehicles, Air Pollution, and Human Health.
+Retrieved from https://www.ucsusa.org/resources/vehicles-air-pollution-human-health.
+
+[2] National Geographic Society (2012). Air Pollution.
+Retrieved from https://www.nationalgeographic.org/encyclopedia/air-pollution/.
+
+[3] Berman, B. (2017, June 21). 2017 Electric Car Rankings.
+Retrieved from https://www.plugincars.com/electric-cars-rack-nearly-perfect-safety-ratings-132968.html.
+
+[4] Shahan, Z. (2019, May 24). Visualization: 2012–2019 US Electric Car Sales
+(This Is A Must See). EcoTropical.
+Retrieved from https://ecotopical.com/cleantechnica/257184/visualization-20122019-us-electric-car-sales-must-see/.
+
+## Appendix 1: Data Dictionary
+
+| Variable name          | Description                          | Data type .    | Measurement type .     |
+| ---------------------- | ------------------------------------ | -------------- | ---------------------- |
 
 
