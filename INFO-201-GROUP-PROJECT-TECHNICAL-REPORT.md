@@ -96,5 +96,6 @@ For organizing our data using these big datasets, we filtered out columns that w
 * In **dataset 2**, we directly removed the columns we don't require from the dataset using **select and the '-' operator**. Some of these columns include, **city08U, cityA08U, startStop, hpv etc**. 
 For this particular dataset, the naming of the columns were unclear. So while selecting the columns useful to us, we renamed them using the metadata for our users to understand it better. We didn't have any problem dealing with missing values as the dataset was good and had none. Information on all the variables we used from this dataset can be found in **Appendix 1: Data Dictionary**. 
 
-## 4.0 Information Visualizations 
+## 4.0 Information Visualizations
+### Visualization one 
 ![Visualization 1](https://github.com/BrianDarmitzel/INFO-201-Group-Project/blob/master/pictures/visualization1.png)
