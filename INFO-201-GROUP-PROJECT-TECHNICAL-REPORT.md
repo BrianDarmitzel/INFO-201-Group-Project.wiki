@@ -94,4 +94,6 @@ The dataset is available here. [Light Duty Vehicles and Trucks Test Results](htt
 
 ### How we organized and cleaned our data
 For organizing our data using these big datasets, we filtered out columns that we felt we don't need. 
-* In **dataset 1**, we filtered out columns like **Number of Gears, Transmission Type and Certificate Region**. We mainly used columns like **Model Year, Represented Test Vehicle Make, Represented Test Vehicle Model, Emission Name andRounded Emission Result**. These were the most useful columns to us and we filtered it using how much Carbon Monoxide they emit. Refer to **Appendix 1: Data Dictionary** for more information on these variables. 
+* In **dataset 1**, we filtered out columns like **Number of Gears, Transmission Type and Certificate Region**. We only used five columns, **Model Year, Represented Test Vehicle Make, Represented Test Vehicle Model, Emission Name and Rounded Emission Result**. These were the most useful columns to us and we filtered it by grouping by car manufacturers and using their Carbon Monoxide emissions. We didn't have much problem dealing with missing values as the dataset was good any had barely any missing values. For the rare case of a missing value, we just used **na.rm = true** in our summarize function. Refer to **Appendix 1: Data Dictionary** for more information on these variables. 
+
+* In **dataset 2**, 
