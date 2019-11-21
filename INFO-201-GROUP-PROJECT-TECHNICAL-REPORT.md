@@ -31,7 +31,7 @@ This will help in spreading awareness and influencing people's decision while bu
 Which car manufacturer makes the least green, most polluting cars on the market?
     
 #### Research Question 2:
-Does the environmental friendliness of different cars vary much, or do they all basically pollute the same base amount? How much is this variance and what factors does it stem from the most?
+Which cars are most fuel efficient?
 
 ## 3.0  The Data Sets
 ### Dataset 1
@@ -101,3 +101,10 @@ For this particular dataset, the naming of the columns were unclear. So while se
 ![Visualization 1](https://github.com/BrianDarmitzel/INFO-201-Group-Project/blob/master/pictures/vis1.png)
 
 As you can see above, we implemented a bar graph that directly answers **Research Question 1** by showing us the **top 10** car manufacturers that contribute to most pollution. We show this by setting **Average Carbon Monoxide Emitted (g/mi)** on the x-axis against various **car manufacturers** on the y-axis. Furthermore, we ordered our results is descending order so it is easier for anyone to understand the exact ranking in terms of pollution. 
+
+### Visualization two
+![Visualization 2](https://github.com/BrianDarmitzel/INFO-201-Group-Project/blob/master/pictures/vis2.png)
+
+As you can see above, we implemented a bar graph that directly answers **Research Question 2** by showing us the **top 10** most fuel efficient car manufacturers based on it's miles per gallon ratio. More miles per gallon implies better fuel efficiency as. More fuel efficiency is better for the environment as lesser gas is used resulting in lesser emission into the atmosphere and cheaper cost of fuel. We show this by setting **Miles per gallon on city** on the x-axis against various **car manufacturers** on the y-axis. Furthermore, we ordered our results is descending order so it is easier for anyone to understand the exact ranking in terms of fuel efficiency. 
+
+
