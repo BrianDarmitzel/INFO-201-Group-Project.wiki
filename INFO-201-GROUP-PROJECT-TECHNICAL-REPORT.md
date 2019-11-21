@@ -134,8 +134,12 @@ Retrieved from https://www.plugincars.com/electric-cars-rack-nearly-perfect-safe
 Retrieved from https://ecotopical.com/cleantechnica/257184/visualization-20122019-us-electric-car-sales-must-see/.
 
 ## Appendix 1: Data Dictionary
+### Dataset 1:
 
 | Variable name          | Description                          | Data type .    | Measurement type .     |
 | ---------------------- | ------------------------------------ | -------------- | ---------------------- |
-
-
+| Number of Gears        | Number of gears in each car model .  | Number         |                        |
+| Model year             | The year the current model was made  | Number         | year                   |  
+| Represented Test Vehicle Make | Name of the car brand .       | String .       |                        |
+| Emission Name          |Name of the gas emitted from the car  | String         |                        |
+| Rounded Emission result | Value of emission emitted .         | Number .       | grams/ mile .          |
