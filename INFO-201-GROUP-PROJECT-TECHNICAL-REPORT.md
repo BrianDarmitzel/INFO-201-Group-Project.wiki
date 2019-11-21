@@ -38,7 +38,7 @@ Is there a certain fuel type that is consistently more eco friendly? If so, what
 
 ## 3.0  The Data Sets
 ### Dataset 1
-The dataset is available here [Light Duty Vehicles and Trucks Test Results](https://www.epa.gov/sites/production/files/2019-02/light-duty-vehicle-test-results-report-2014-present.xlsx)
+The dataset is available here [Light Duty Vehicles and Trucks Test Results](https://www.epa.gov/sites/production/files/2019-02/light-duty-vehicle-test-results-report-2014-present.xlsx).
 * #### Who created it?
   This dataset was created by the EPA (United States Environmental Protection Agency). 
 * #### Why was it created?
@@ -63,3 +63,28 @@ The dataset is available here [Light Duty Vehicles and Trucks Test Results](http
   which type of vehicle is most environment friendly (**Environmental Sustainability**). One drawback of the 
   dataset is that you cannot consider other countries (**Crossing National Boundaries**) as this dataset only 
   deals with cars in the US.
+
+### Dataset 2
+* #### Who created it?
+  This dataset was created by the U.S Department of Energy. 
+* #### Why was it created?
+  It was created to provide the public with fuel economy data of the different car manufacturers in the US.
+* #### Where can you access it?
+  You can access the dataset [here](https://www.fueleconomy.gov/feg/download.shtml). 
+* #### What represents an “observation”?
+  An **"observation"** consists of vehicle information with very specific details of the cars like type of 
+  alternative fuel used, annual petroleum consumption in barrels, time to charge an electric vehicle in hours at 
+  120 V etc. 
+* #### What “variables” does each observation have?
+  There are 83 columns in this dataset with many we don't require for the purpose of our project. Since we aim to 
+  determine which type of vehicle result in less pollutions, the vehicle category with more variables would lead 
+  to more accurate analysis. In addition, the dataset includes green house gas scores(ghgScore), not only CO2 
+  standard, which helps us comprehensively figure out its impact on environment. Information about each variable 
+  can be found in **Appendix 1: Data Dictionary**.
+  Dictionary**. 
+* #### How big is the dataset?
+  The dataset is large (smaller compared to **dataset 1**) containing about 41,956 entries. Thus, we can come up 
+  with good insights as the dataset contains all or nearly all major car manufactures in the US with more specific 
+  vehicle information. 
+* #### Strengths and weaknesses
+ 
