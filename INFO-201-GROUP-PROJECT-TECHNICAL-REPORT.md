@@ -108,6 +108,8 @@ As you can see above, we implemented a bar graph that directly answers **Researc
 As you can see above, we implemented a bar graph that directly answers **Research Question 2** by showing us the **top 10** most fuel efficient car manufacturers based on it's miles per gallon ratio. More miles per gallon implies better fuel efficiency. More fuel efficiency is better for the environment as lesser gas is used resulting in lesser emission into the atmosphere and cheaper cost of fuel. We show this by setting **Miles per gallon on city** on the x-axis against various **car manufacturers** on the y-axis. Furthermore, we ordered our results is descending order so it is easier for anyone to understand the exact ranking in terms of fuel efficiency. 
 
 ## 5.0 Technical description of Shiny application
+We built our Shiny application primarily through the R programming language’s libraries and frameworks. Our app is titled “Green Car Research Project” and has four tabs. The Introduction tab has a small description of our project. The Categories tab has some visualizations regarding the fuel efficiency of cars. The Search tab has an option to select a car manufacturer and shows some details and statistics about that car brand. Finally, the About tab has our group’s information.
+
 ### 5.1 How did we load our data?
 The data was given to us in **CSV** format. We loaded the data by sourcing the .R files that read the CSV files into a dataframe.
 
@@ -118,6 +120,21 @@ The libraries used in the shiny application were **shiny, htmltools and ggplot2*
 We used a single R file to implement the shiny application.
 
 ## 6.0 Conclusion
+In the opinion of our group, this project was an interesting exercise in creating
+an entire project from scratch and working together to solve an unknown problem.
+We thought that it allowed us excellent amounts of independent choice and freedom
+to choose topics that we are both passionate about and feel are truly important
+to our generation. There were also, at times, moments when we felt that directions
+may have been a bit too vague and our requirements were not always the most specific.
+But from these sometimes vague requirements we learned how to interpret directions
+in the way that we saw best fit and to make the most of what we had to work with.
+We learned that sometimes good grades cannot be earned by just following guidelines
+and rules mindlessly. Success requires constant effort and an open mind to developing
+your best work and making sure that you see it through to the end. And from this
+project, we have gained valuable experience in working in teams and contributing
+to a technical project involving lots of knowledge about the R programming language
+and it's many sub-packages, such as Shiny. In this way we are more prepared to go
+into the professional world ready to take on both STEM and non-STEM careers.
 
 ## References
 [1] Union of Concerned Scientists. (2014, July 18). Vehicles, Air Pollution, and Human Health.
@@ -143,3 +160,15 @@ Retrieved from https://ecotopical.com/cleantechnica/257184/visualization-2012201
 | Represented Test Vehicle Make | Name of the car brand .       | String .       |                        |
 | Emission Name          |Name of the gas emitted from the car  | String         |                        |
 | Rounded Emission result | Value of emission emitted .         | Number .       | grams/ mile .          |
+
+### Dataset 2:
+
+| Variable name          | Description                          | Data type .    | Measurement type .     |
+| ---------------------- | ------------------------------------ | -------------- | ---------------------- |
+| barrels08              | Annual petroleum consumption in barrels for main fuel| Number | Manual |
+| barrelsA08             | Annual petroleum consumption in barrels for alternate fuel| Number | Manual | 
+| charge120              | Time to charge electric vehicle at 120 V | Number| Hours | 
+| charge240              | Time to charge electric vehicle at 240 V | Number | Hours |
+| combinedCD             | Combined gas usage  in charge depleting mode | Number | (gal/100 mi) |
+| combinedUF             | EPa combined utility factor for PHEV | Number | |
+| ghgScore               | EPA GHG score | Number | |
