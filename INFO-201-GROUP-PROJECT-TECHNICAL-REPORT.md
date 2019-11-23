@@ -61,6 +61,7 @@ The dataset is available here. [Light Duty Vehicles and Trucks Test Results](htt
   deals with cars in the US.
 
 ### Dataset 2
+The dataset is available [here](https://www.fueleconomy.gov/feg/epadata/vehicles.csv.zip).
 * #### Who created it?
   This dataset was created by the U.S Department of Energy. 
 * #### Why was it created?
