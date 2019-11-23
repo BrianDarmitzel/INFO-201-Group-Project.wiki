@@ -191,7 +191,7 @@ Retrieved from https://ecotopical.com/cleantechnica/257184/visualization-2012201
 
 ## Appendix 2: Reflections
 
-### Rishab Goyal
+### Rishabh Goyal
 Through this project, I learned a lot about data wrangling and manipulation techniques such as filtering, cleaning, and sorting data. I also gained some insights into car features and emission types by working on data sets about vehicles. The satisfying part about this project was making an actual interactive application with various panels and bars. I have never created an app before. The frustrating part was working with data and dealing with errors. The data sets were huge and there were missing values in a lot of cells. So filtering out bad data and selecting specific rows and columns took a lot of time and effort. Next time, I would probably want to take coding the data manipulation part more seriously because I realized how time-consuming it can be. As a coder, I learned to design a user interface as well as server-side programming. I can finally say that I developed an application after this project.
 
 ### Brian Darmitzel
