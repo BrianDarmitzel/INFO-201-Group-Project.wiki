@@ -41,8 +41,7 @@ The dataset is available here. [Light Duty Vehicles and Trucks Test Results](htt
 * #### Why was it created?
   It was created to demonstrate compliance with federal fuel economy regulations. 
 * #### Where can you access it?
-  You can access the dataset [here](https://www.epa.gov/compliance-and-fuel-economy-data/annual-certification- 
-  data-vehicles-engines-and-equipment) on EPA's website. 
+  You can access the dataset [here](https://www.epa.gov/compliance-and-fuel-economy-data/annual-certification-data-vehicles-engines-and-equipment) on EPA's website. 
 * #### What represents an “observation”?
   An **"observation"** consists of the manufacturer's name and model including specific information about the car 
   like it's weight, transmission type, type of fuel it runs on etc. 
