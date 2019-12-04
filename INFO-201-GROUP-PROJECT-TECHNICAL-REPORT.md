@@ -109,7 +109,8 @@ As you can see above, we implemented a bar graph that directly answers **Researc
 
 ### Visualization three
 ![Visualization 3](https://github.com/BrianDarmitzel/INFO-201-Group-Project/blob/master/pictures/searchviz.png)
-As you can see above, we implemented a column bar chart as part of the search tab of our shiny app. So far, our visualizations only considered manufacturers  
+As you can see above, we implemented a column bar chart as part of the search tab of our shiny app. So far, our visualizations only considered manufacturers. This particular one consider specific models of cars. Furthermore,  the values shown on the bars represent how much above or below average the selected car is in relation to all other cars in our data. If the number shown is better than the average value of all other cars, then it will be shown in blue. For example, a lower MPG and higher gas consumption will both be shown as red on the graph. 
+For this visualization we have combined 6 different graphs that give us a good idea about the eco friendly nature of the cars.
 
 ## 5.0 Technical description of Shiny application
 We built our Shiny application primarily through the R programming language’s libraries and frameworks. Our app is titled “Green Car Research Project” and has five tabs. The Introduction tab has a small description of our project. The Visualizations tab has some visualizations regarding the fuel efficiency of cars. The Search tab has an option to select a specific car model and provide some details and statistics about that car brand. Additionally, the search tab shows us a visualization about how the user selected car model compares to the average of all the cars in our dataset. Finally, the About tab has our group’s information.
@@ -153,6 +154,12 @@ Retrieved from https://www.plugincars.com/electric-cars-rack-nearly-perfect-safe
 [4] Shahan, Z. (2019, May 24). Visualization: 2012–2019 US Electric Car Sales
 (This Is A Must See). EcoTropical.
 Retrieved from https://ecotopical.com/cleantechnica/257184/visualization-20122019-us-electric-car-sales-must-see/.
+
+[5] "Learn About Green Vehicles | US EPA". US EPA, 2019. Online. Internet. 4 Dec. 2019. . Available: https://www.epa.gov/greenvehicles/learn-about-green-vehicles.
+
+[6] Brinson, Linda. "How much air pollution comes from cars?". HowStuffWorks, 2019. Online. Internet. 4 Dec. 2019. . Available: https://auto.howstuffworks.com/air-pollution-from-cars.htm.
+
+[7] "air pollution". National Geographic Society, 2019. Online. Internet. 4 Dec. 2019. . Available: https://www.nationalgeographic.org/encyclopedia/air-pollution/#:~:targetText=Long%2Dterm%20health%20effects%20from,air%20pollutants%20cause%20birth%20defects.
 
 ## Appendix 1: Data Dictionary
 ### Dataset 1:
