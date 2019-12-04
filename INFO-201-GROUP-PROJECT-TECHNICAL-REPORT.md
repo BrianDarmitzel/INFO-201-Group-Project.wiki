@@ -28,10 +28,10 @@ This will help in spreading awareness and influencing people's decision while bu
 
 ## 2.0 Research Questions
 #### Research Question 1:
-Which car manufacturer makes the least green, most polluting cars on the market?
+Which car manufacturer makes the most 'eco-friendly' cars, as in which of these manufacturers does the least harm to the environment through their cars?
     
 #### Research Question 2:
-Which cars are most fuel efficient?
+Which car manufacturers make the most fuel-efficient cars, and can run the furthest on a single gallon of gasoline?
 
 ## 3.0  The Data Sets
 ### Dataset 1
