@@ -107,17 +107,21 @@ As you can see above, we implemented a bar graph that directly answers **Researc
 
 As you can see above, we implemented a bar graph that directly answers **Research Question 2** by showing us the **top 20** most fuel efficient car manufacturers based on it's miles per gallon ratio. More miles per gallon implies better fuel efficiency. More fuel efficiency is better for the environment as lesser gas is used resulting in lesser emission into the atmosphere and cheaper cost of fuel. We allow the user to choose what goes on the x-axis. They have the option of comparing fuel efficiency of cars based on city MPG, highway MPG and an option to look at both. In the example above, we set **Miles per gallon on city** on the x-axis against various **car manufacturers** on the y-axis. Furthermore, we ordered our results is descending order so it is easier for anyone to understand the exact ranking in terms of fuel efficiency. 
 
+### Visualization three
+![Visualization 3](https://github.com/BrianDarmitzel/INFO-201-Group-Project/blob/master/pictures/searchviz.png)
+As you can see above, we implemented a column bar chart as part of the search tab of our shiny app. So far, our visualizations only considered manufacturers  
+
 ## 5.0 Technical description of Shiny application
-We built our Shiny application primarily through the R programming language’s libraries and frameworks. Our app is titled “Green Car Research Project” and has four tabs. The Introduction tab has a small description of our project. The Categories tab has some visualizations regarding the fuel efficiency of cars. The Search tab has an option to select a car manufacturer and shows some details and statistics about that car brand. Finally, the About tab has our group’s information.
+We built our Shiny application primarily through the R programming language’s libraries and frameworks. Our app is titled “Green Car Research Project” and has five tabs. The Introduction tab has a small description of our project. The Visualizations tab has some visualizations regarding the fuel efficiency of cars. The Search tab has an option to select a specific car model and provide some details and statistics about that car brand. Additionally, the search tab shows us a visualization about how the user selected car model compares to the average of all the cars in our dataset. Finally, the About tab has our group’s information.
 
 ### 5.1 How did we load our data?
 The data was given to us in **CSV** format. We loaded the data by sourcing the .R files that read the CSV files into a dataframe.
 
 ### 5.2 What major libraries did we use?
-The libraries used in the shiny application were **shiny, htmltools and ggplot2**.
+The libraries used in the shiny application were **shiny, htmltools, ggplot2, dplyr, plotly, gridExtra and shinythemes**.
 
 ### 5.3 How did we organize our code (directories and code files)?
-We used a single R file to implement the shiny application.
+We organized our code into 3 files, **my_ui.R, my_server.R and app.R**. The my_ui file is responsible for creating the user interface for our shiny app. The my_server file creates the data and interaction that the app's UI can work with. The app.R file combines the server and UI file in order to launch the application.
 
 ## 6.0 Conclusion
 In the opinion of our group, this project was an interesting exercise in creating
