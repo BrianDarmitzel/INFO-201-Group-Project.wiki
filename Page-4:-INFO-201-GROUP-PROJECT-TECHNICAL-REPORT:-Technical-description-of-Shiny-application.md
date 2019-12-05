@@ -9,3 +9,5 @@ The libraries used in the shiny application were **shiny, htmltools, ggplot2, dp
 
 ### 5.3 How did we organize our code (directories and code files)?
 We organized our code into 3 files, **my_ui.R, my_server.R and app.R**. The my_ui file is responsible for creating the user interface for our shiny app. The my_server file creates the data and interaction that the app's UI can work with. The app.R file combines the server and UI file in order to launch the application.
+
+[Next Page](https://github.com/BrianDarmitzel/INFO-201-Group-Project/wiki/Page-5:-INFO-201-GROUP-PROJECT-TECHNICAL-REPORT:-Conclusion-and-References)
