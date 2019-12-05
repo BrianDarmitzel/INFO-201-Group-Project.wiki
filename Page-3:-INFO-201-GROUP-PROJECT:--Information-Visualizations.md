@@ -13,3 +13,5 @@ As you can see above, we implemented a bar graph that directly answers **Researc
 ![Visualization 3](https://github.com/BrianDarmitzel/INFO-201-Group-Project/blob/master/pictures/searchviz.png)
 As you can see above, we implemented a column bar chart as part of the search tab of our shiny app. So far, our visualizations only considered manufacturers. This particular one consider specific models of cars. Furthermore,  the values shown on the bars represent how much above or below average the selected car is in relation to all other cars in our data. If the number shown is better than the average value of all other cars, then it will be shown in blue. For example, a lower MPG and higher gas consumption will both be shown as red on the graph. 
 For this visualization we have combined 6 different graphs that give us a good idea about the eco friendly nature of the cars.
+
+[Next Page](https://github.com/BrianDarmitzel/INFO-201-Group-Project/wiki/Page-4:-INFO-201-GROUP-PROJECT-TECHNICAL-REPORT:-Technical-description-of-Shiny-application)
